@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "极简 MBTI",
+  "version": "1.0.0",
+  "description": "3分钟极简美学 MBTI 测试，获取专属人生行动指南。",
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "打开 MBTI 测试"
+  }
+}
